@@ -28,9 +28,41 @@ Your applications send people there, so most people never type it. The account p
 {{< screenshot name="login" alt="An organization's sign-in page with two Continue with buttons, a passkey button and an email field" class="max-w-3xl" >}}
 
 Visiting `https://id.example.com/` itself signs no one in: it tells a signed-out visitor to start from their
-application or their organization's sign-in link. Administrators of the primary organization sign in at `/admin`.
+application or their organization's sign-in link, unless the server lets people
+[find their organization by name](#finding-an-organization-by-name). Administrators of the primary organization sign in
+at `/admin`.
 
 A browser keeps one session per organization. Being signed in to one organization is not being signed in to another.
+
+### Finding an organization by name
+
+Some applications cannot send people to their own organization's sign-in page: one address serves every
+organization, such as an AI assistant's connector or a shared portal, so the person has to say which organization they
+belong to. Listing the organizations would show every visitor who uses your server. Instead, the home page can ask for
+the organization's **name** (the `acme` of `/o/acme/login`) and take the person to that organization's sign-in page.
+They still sign in there, under the organization's own rules.
+
+{{< screenshot name="find-org" alt="The home page: Acme Corporation offered as used in this browser, and a box for an organization's name" class="max-w-3xl" >}}
+
+Turn it on for the server with `server.find_org_by_name = true` (`--find-org-by-name`,
+`QUISORA_FIND_ORG_BY_NAME=true`). It is off by default, and while it is off nobody is offered the option. Then each
+organization chooses whether it can be found: its administrators switch **Find this organization by its name** on its
+**Overview** (or `PUT /api/orgs/{org}/find-by-name`), and super admins can also switch it in the organization's
+**Edit** dialog. Until then the home page answers its name as one that does not exist.
+
+{{< screenshot name="find-org-switch" alt="The Home page card on an organization's overview, with the Find this organization by its name switch on" class="max-w-2xl" >}}
+
+- **People type the name** in any letter case. If the name matches the first part of your application's address, they
+  can paste that address instead: `https://acme.example.com/home` finds `acme`. It does not have to match; it only
+  makes it easier.
+- **Nothing is listed.** A name that finds no organization gets the same answer whatever the reason. One address may
+  try 20 names a minute, found or not, and the first refusal is recorded in the audit log.
+- **The browser remembers** the last five organizations it found and offers them above the box, each with a way to
+  forget it. Nothing is chosen for the person, so someone who works in several organizations, such as a help desk,
+  just picks another. Renaming an organization, or switching it off, makes browsers forget it.
+- **Signed in,** the home page still takes a name, and links to the person's account.
+
+The name is not a secret: it is already in the organization's sign-in link. To stop people finding it, switch it off.
 
 ## Ways to sign in
 
