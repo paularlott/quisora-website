@@ -149,8 +149,8 @@ password too. It is off by default and never used for managers and administrator
 is acceptable.
 {{< /tip >}}
 
-**To turn it on:** a super admin opens **Organizations**, **Edit**, and ticks **Allow codes by email as a second
-factor** under **Sign-in methods**. The server must be able to send email (see [Email](/docs/running/settings/#email)). Without
+**To turn it on:** a super admin edits the organization on the **Organizations** page, opens the **Sign-in** tab,
+and turns on **Allow codes by email as a second factor**. The server must be able to send email (see [Email](/docs/running/settings/#email)). Without
 it the switch is disabled and says why.
 
 A user can get codes by email when all of these hold:

@@ -27,7 +27,7 @@ A **super admin** turns it on, one organization at a time.
 1. Make a group for the people who verify callers, such as *Customer support*, and add the agents to it. These people
    are called **agents**.
 2. Open **Organizations** and edit the organization.
-3. Under **Caller verification**, turn on **Agents can verify callers**.
+3. Open the **Caller verification** tab and turn on **Agents can verify callers**.
 4. In **Agent groups**, type the group's name and choose it. You can add more than one group.
 5. Choose **Save changes**.
 

@@ -103,7 +103,7 @@ your own (`orders:read`) are listed on the client and passed through in `scope`:
 [authorization details](/docs/applications/authorization-details/) in `authorization_details`.
 
 `picture` is the address of a 256 by 256 pixel image you can put straight in an `<img>`. It is left out when the user
-has none. Who may set pictures is the organization's **Profile pictures** setting.
+has none. Who may set pictures is the organization's **Profile pictures** setting, on the **General** tab of its dialog.
 
 ### The idp scope
 

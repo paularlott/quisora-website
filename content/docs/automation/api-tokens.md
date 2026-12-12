@@ -56,8 +56,8 @@ means the token lacks the scope that call needs.
 - To end every personal token in an organization at once, use [emergency sign-out](/docs/security/emergency-sign-out/)
   with **End personal API tokens too**.
 
-A token lasts at most the organization's longest lifetime, set by a super admin on the organization (the server
-default is 365 days). Setting a new secret does not extend it.
+A token lasts at most the organization's longest lifetime, set by a super admin on the organization's **API tokens**
+tab (the server default is 365 days). Setting a new secret does not extend it.
 
 Every change made with a token is recorded in the [audit log](/docs/running/audit-log/) with the token's id, so a
 misused token can be found and deleted.
@@ -93,8 +93,8 @@ their organization role, their application roles and their tags.
 
 Two settings decide whether it works:
 
-1. **Who may make them.** A super admin sets **API tokens for applications** in the organization's dialog on the
-   **Organizations** page: nobody (the default), the members of chosen groups, or everyone. It is checked every time
+1. **Who may make them.** A super admin sets **Who may make them** on the **API tokens** tab of the organization's
+   dialog, on the **Organizations** page: nobody (the default), the members of chosen groups, or everyone. It is checked every time
    a token is used, so turning it off stops the tokens at once. They are kept, and work again if you turn it back on.
 2. **Which applications accept them.** An application must have **Accepts personal API tokens** turned on in its
    settings (off by default, never for a public client). Until then it sees every `api` token as inactive.

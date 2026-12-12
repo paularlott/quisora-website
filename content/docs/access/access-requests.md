@@ -81,6 +81,9 @@ them, oldest first, with who asked, for which tenant, how long and why.
 
 {{< screenshot name="app-request-approvals" alt="The Approvals page: a waiting request, and the group's decisions with their filters" >}}
 
+The **Request access** and **Approvals** pages update by themselves. An approver sees a new request as soon as it is
+sent, and the person who asked sees the decision as soon as it is made.
+
 Nobody decides their own request: an approver who asked themselves sees it marked, for someone else to decide. A
 guest from another organization never approves.
 

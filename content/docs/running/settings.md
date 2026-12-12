@@ -58,8 +58,13 @@ The public URL must be https, and a host name rather than an IP address, or pass
 
 Sessions, tokens and sign-in settings are described in their own guides ([sign-in](/docs/sign-in/),
 [applications](/docs/applications/)). A few are only server defaults that an organization can override in the console
-(**Organizations**, edit): `limits.password_min_length`, `limits.lockout_attempts`, `limits.lockout_minutes`,
-`limits.grants_per_user`, `tokens.api_token_max_days`, `session.privileged_ttl` and `session.privileged_idle`.
+(**Organizations**, edit): `limits.password_min_length`, `limits.lockout_attempts` and `limits.lockout_minutes` on the
+**Passwords** tab, `limits.grants_per_user`, `session.privileged_ttl` and `session.privileged_idle` on the **Sessions**
+tab, and `tokens.api_token_max_days` on the **API tokens** tab. [Password expiry](/docs/sign-in/password-changes/)
+has no server setting: each organization turns it on for itself.
+
+`server.find_org_by_name` (`--find-org-by-name`, off by default) lets people
+[find their organization by its name](/docs/sign-in/#finding-an-organization-by-name) on the server's home page.
 
 ## TLS certificates
 

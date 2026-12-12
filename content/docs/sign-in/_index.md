@@ -14,6 +14,7 @@ people here is in [Connecting applications](/docs/applications/).
 - Invite people: [inviting people](#inviting-people)
 - Set how long people stay signed in: [sessions](#sessions)
 - Add passkeys and authenticator apps, and require a second factor: [second factors](/docs/sign-in/second-factors/)
+- Make passwords expire, or ask one person for a new password: [password expiry](/docs/sign-in/password-changes/)
 - Let people sign in with Google, Microsoft or your own single sign-on: [upstream providers](/docs/sign-in/providers/)
 - Let people from another organization in as guests: [guest accounts](/docs/sign-in/guest-accounts/)
 - Keep administrator accounts safe: [protecting administrators](/docs/sign-in/protecting-administrators/)
@@ -47,8 +48,8 @@ They still sign in there, under the organization's own rules.
 Turn it on for the server with `server.find_org_by_name = true` (`--find-org-by-name`,
 `QUISORA_FIND_ORG_BY_NAME=true`). It is off by default, and while it is off nobody is offered the option. Then each
 organization chooses whether it can be found: its administrators switch **Find this organization by its name** on its
-**Overview** (or `PUT /api/orgs/{org}/find-by-name`), and super admins can also switch it in the organization's
-**Edit** dialog. Until then the home page answers its name as one that does not exist.
+**Overview** (or `PUT /api/orgs/{org}/find-by-name`), and super admins can also switch it on the **General** tab of
+the organization's **Edit** dialog. Until then the home page answers its name as one that does not exist.
 
 {{< screenshot name="find-org-switch" alt="The Home page card on an organization's overview, with the Find this organization by its name switch on" class="max-w-2xl" >}}
 
@@ -66,7 +67,8 @@ The name is not a secret: it is already in the organization's sign-in link. To s
 
 ## Ways to sign in
 
-Each organization chooses its methods. A super admin opens **Organizations**, **Edit**, then **Sign-in methods**. Each
+Each organization chooses its methods. A super admin edits the organization on the **Organizations** page and opens
+the **Sign-in** tab. Each
 tenant can narrow the methods for its applications, never widen them: open the tenant and choose **Edit sign-in
 rules**.
 
@@ -98,7 +100,7 @@ its second factor, and unused invitation and reset links.
 ## Sessions
 
 Browser sessions last 7 days from sign-in and end after 24 hours without use. An organization can set shorter
-lengths on its settings, never longer. For managers and above, a session lasts at most 12 hours, and ends after 1 hour
+lengths on the **Sessions** tab of its dialog, never longer. For managers and above, a session lasts at most 12 hours, and ends after 1 hour
 without use. The primary organization's settings cover the super admins, so only super admins change them.
 
 Users see their sessions on their account page and can end any of them. Administrators can end a user's sessions from

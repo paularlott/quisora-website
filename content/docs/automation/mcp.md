@@ -63,8 +63,8 @@ admin turns it on.
 
 ### Turning it on
 
-1. **Switch it on for the organization.** A super admin edits the organization on the **Organizations** page and
-   turns on **MCP server** under **AI assistants**. The organization's overview then shows the address under
+1. **Switch it on for the organization.** A super admin edits the organization on the **Organizations** page and,
+   on the **General** tab, turns on **MCP server** under **AI assistants**. The organization's overview then shows the address under
    **Addresses**.
 2. **Choose who may sign AI clients in.** In a tenant's **Sign-in rules**, turn on **Allow self-registered apps** and
    add the address under **Resources**.
