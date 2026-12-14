@@ -73,7 +73,7 @@ Good to know:
 
 ## Approving
 
-Every member of a group that approves sees **Approvals** in their account menu. It lists the requests waiting for
+Every member of a group that approves sees **Approvals** in the left menu of their account. It lists the requests waiting for
 them, oldest first, with who asked, for which tenant, how long and why.
 
 1. Choose **Approve** or **Deny**. You can add a note, which the person sees.

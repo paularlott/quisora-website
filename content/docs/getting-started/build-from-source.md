@@ -6,7 +6,7 @@ weight: 40
 
 You don't need to build Quisora to use it. Build it if you want to change it.
 
-You need Go 1.27, Node 24 and [Task](https://taskfile.dev).
+You need Go 1.27, Node 26 and [Task](https://taskfile.dev).
 
 1. **Get the code:**
 

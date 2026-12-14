@@ -40,14 +40,14 @@ an agent group. Managers can't add themselves or anyone else.
 the primary one. Turn it on if your own support team, in the primary organization, also supports this organization's
 people. Only the primary organization's agents can ever verify people of another organization.
 
-Once it is on, people who can be verified see **Verify a call** in their account menu. Agents also see
-**Verify a caller** at the top of theirs.
+Once it is on, people who can be verified see **Verify a call** in the left menu of their account. Agents also see
+**Verify a caller** there.
 
 ## Verifying a caller
 
 This is the agent's side.
 
-1. Open the account menu and choose **Verify a caller**.
+1. In the left menu of your account, choose **Verify a caller**.
 2. If you are an agent of the primary organization and another organization lets you verify its people, choose the
    **Organization** first. It starts as your own.
 3. In **Person**, type the start of the caller's name, username or email, and choose them.
@@ -58,7 +58,7 @@ This is the agent's side.
 
 {{< screenshot name="verify-caller-start" alt="The Verify a caller page with Alan Turing chosen, They called us selected and a reason filled in" >}}
 
-7. Read the code to the caller. Tell them to open **Verify a call** in their account menu. The page shows the address
+7. Read the code to the caller. Tell them to open **Verify a call** in the left menu of their account. The page shows the address
    too.
 
 {{< screenshot name="verify-caller-waiting" alt="Verify a caller while waiting: the six-digit code to read out, how long it works, and today's verifications below with each result" >}}
@@ -85,7 +85,7 @@ An agent can't verify themselves, or a super admin. Each agent can start up to 6
 
 This is the caller's side: someone on a call with your support team.
 
-1. Open the account menu and choose **Verify a call**.
+1. In the left menu of your account, choose **Verify a call**.
 2. Look at **Verifying you now**. It shows who has started a verification for you, from which organization, and why.
    It never shows the code. If someone on the phone asks you for a code and nobody shows here, they didn't start a
    verification.

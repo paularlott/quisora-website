@@ -17,6 +17,7 @@ groups.
 - Let people ask for access, and have someone approve it: [access requests](/docs/access/access-requests/).
 - Let people from another organization in as guests: [guest accounts](/docs/sign-in/guest-accounts/).
 - Let your support team confirm that a caller is the account holder: [verifying callers](/docs/access/verifying-callers/).
+- Let people check that a message really came from you: [verifying senders](/docs/access/verifying-senders/).
 
 ## Tenants
 
@@ -85,4 +86,5 @@ remove people from the group.
 - [Access for a limited time](/docs/access/timed-access/): access that ends, and signs people out, at a set time
 - [Access requests](/docs/access/access-requests/): people ask for access for a while, and an approver group decides
 - [Verifying callers](/docs/access/verifying-callers/): your support team confirms the person on a call is the account holder
+- [Verifying senders](/docs/access/verifying-senders/): a one-time code proves a message came from its sender
 - [Guest accounts](/docs/sign-in/guest-accounts/): people from another organization, let in through a provider

@@ -14,6 +14,7 @@ ways to run it safely, what to do when something goes wrong, and how to keep a r
 - Keep the master key and other secrets in a secret store: [secrets in Vault or 1Password](/docs/security/secret-stores/)
 - Sign everyone out at once, or lock one person out: [emergency sign-out and lock-out](/docs/security/emergency-sign-out/)
 - Let your support team confirm who is on a phone call: [verifying callers](/docs/access/verifying-callers/)
+- Let people check that a message really came from you: [verifying senders](/docs/access/verifying-senders/)
 - Find out what personal data Quisora keeps: [personal data in Quisora](/docs/security/privacy/)
 - Keep audit evidence, such as for SOC 2: [audit evidence](/docs/security/soc2/)
 

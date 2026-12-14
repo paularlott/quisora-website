@@ -60,7 +60,7 @@ Sessions, tokens and sign-in settings are described in their own guides ([sign-i
 [applications](/docs/applications/)). A few are only server defaults that an organization can override in the console
 (**Organizations**, edit): `limits.password_min_length`, `limits.lockout_attempts` and `limits.lockout_minutes` on the
 **Passwords** tab, `limits.grants_per_user`, `session.privileged_ttl` and `session.privileged_idle` on the **Sessions**
-tab, and `tokens.api_token_max_days` on the **API tokens** tab. [Password expiry](/docs/sign-in/password-changes/)
+tab, `tokens.api_token_max_days` on the **API tokens** tab, and `limits.sender_code_days` on the **Sender codes** tab. [Password expiry](/docs/sign-in/password-changes/)
 has no server setting: each organization turns it on for itself.
 
 `server.find_org_by_name` (`--find-org-by-name`, off by default) lets people
@@ -174,6 +174,7 @@ orchestrator has polled `/readyz` in the last two minutes, `/readyz` first answe
 | `limits.grants_per_user` | 1000 | Refresh grants one user may hold | Next grant |
 | `limits.sessions_per_user` | 100 | Browser sessions one user may hold (1 to 10000). Past it the least recently used end. | Next sign-in |
 | `limits.access_requests_waiting` | 10 | [Access requests](/docs/access/access-requests/) one person may have waiting for a decision at once (1 to 10000) | Next request |
+| `limits.sender_code_days` | 3 | Days a [sender code](/docs/access/verifying-senders/) works, and is kept (1 to 30) | Codes made from then on |
 | `limits.access_requests_kept_days` | 90 | Days a closed access request is kept (1 to 3650). The audit log keeps the history. | Requests that close from then on |
 | `limits.password_workers` | CPUs | Passwords hashed at once | Restart |
 | `limits.ephemeral_mb` | 1024 | Memory for short-lived sign-in state (with a shared database, what each node writes there) | Restart |

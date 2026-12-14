@@ -33,6 +33,9 @@ application or their organization's sign-in link, unless the server lets people
 [find their organization by name](#finding-an-organization-by-name). Administrators of the primary organization sign in
 at `/admin`.
 
+Where an organization has [sender codes](/docs/access/verifying-senders/) on, its sign-in page also links to **Verify a
+sender**, where people check that a message really came from its sender.
+
 A browser keeps one session per organization. Being signed in to one organization is not being signed in to another.
 
 ### Finding an organization by name
